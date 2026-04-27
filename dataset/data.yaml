@@ -1,0 +1,6 @@
+path: C:/Users/Alok/Weed detection system/dataset
+train: train/images
+val:   valid/images
+
+nc: 2
+names: ['crop', 'weed']

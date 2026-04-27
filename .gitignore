@@ -1,0 +1,42 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+weedscan-web/dist/
+weedscan-web/.vite/
+
+# ── Dataset images (too large for GitHub) ────────────────────────────────────
+dataset/train/images/
+dataset/train/labels/
+dataset/valid/images/
+dataset/valid/labels/
+dataset_merged/
+
+# ── Training outputs ──────────────────────────────────────────────────────────
+runs/
+*.pt
+yolov8n.pt
+yolov8s.pt
+
+# ── Database (user data, not for repo) ───────────────────────────────────────
+backend/scans.db
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
